@@ -19,8 +19,7 @@ Para:
 - Uma peça pode andar 1 casa se a casa estiver vazia.
 - Uma peça pode pular uma peça se a casa logo depois estiver vazia.
 
-Sequência para vencer
-3, 5, 6, 4, 2, 1, 3, 5, 7, 6, 4, 2, 3, 5, 4
+
 
 ## Como executar
 Salve esse código com o nome  inversao_x_o.py
